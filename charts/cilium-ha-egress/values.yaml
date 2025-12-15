@@ -16,6 +16,13 @@ logLevel: "info"
 # Valid values are "text" and "json"
 logFormat: "json"
 
+extraArgs: []
+# Additional arguments to pass to the operator container command line
+# Example for overriding the load balancer class:
+# extraArgs:
+#  - -load-balancer-class
+#  - lbipam
+
 imagePullSecrets: []
 nameOverride: ""
 fullnameOverride: ""
